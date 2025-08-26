@@ -1,0 +1,128 @@
+/* ====== ESTILOS GERAIS ====== */
+body {
+    font-family: Arial, sans-serif; /* Fonte usada no site */
+    background-color: #fff8f0;      /* Fundo bege claro */
+    margin: 20px;                  /* Espaçamento externo */
+    color: #333;                   /* Cor do texto (cinza escuro) */
+}
+
+/* ====== TÍTULOS ====== */
+h1 {
+    color: #8b4513;                /* Marrom */
+    text-align: center;            /* Centralizado */
+}
+
+h2, h3 {
+    color: #a0522d;                /* Marrom mais claro */
+}
+
+/* ====== IMAGEM ====== */
+img {
+    display: block;                /* Se comporta como bloco */
+    margin: 20px auto;             /* Centralizada */
+    width: 250px;                  /* Largura fixa */
+    border-radius: 12px;           /* Bordas arredondadas */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Sombra leve */
+}
+
+/* ====== LISTA DE INGREDIENTES ====== */
+ul {
+    background: #f5deb3;           /* Fundo bege */
+    padding: 15px;
+    border-radius: 10px;
+    list-style-type: square;       /* Marcadores quadrados */
+    max-width: 300px;
+    margin: auto;
+}
+
+/* ====== LISTA DE PASSOS ====== */
+ol {
+    background: #ffe4b5;           /* Bege diferente para diferenciar */
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+li {
+    margin: 5px 0;                 /* Espaçamento entre os itens */
+}
+
+/* ====== TABELA DE INFORMAÇÕES ====== */
+table {
+    border-collapse: collapse;     /* Remove espaços entre bordas */
+    margin: 20px auto;             /* Centralizada */
+    width: 320px;                  /* Largura fixa */
+    background: #fff5e6;           /* Fundo suave */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+th, td {
+    border: 1px solid #d2b48c;     /* Bordas marrom claro */
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #deb887;           /* Fundo marrom mais forte */
+    color: #fff;                   /* Texto branco */
+}
+
+/* ====== LINKS ====== */
+.links {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.links a {
+    display: inline-block;
+    margin: 5px 10px;
+    padding: 8px 12px;
+    background: #deb887;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;              /* Efeito suave no hover */
+}
+
+.links a:hover {
+    background: #a0522d;           /* Escurece ao passar o mouse */
+}
+
+/* ====== FORMULÁRIO ====== */
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    background: #fff5e6;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+form label {
+    display: block;                /* Cada label em uma linha */
+    margin-top: 10px;
+    font-weight: bold;             /* Texto em negrito */
+}
+
+form input, form select, form button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+form button {
+    background: #8b4513;           /* Marrom */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;               /* Mãozinha no hover */
+    margin-top: 15px;
+}
+
+form button:hover {
+    background: #a0522d;           /* Tom mais claro no hover */
+}
